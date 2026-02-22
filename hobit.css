@@ -1,0 +1,86 @@
+.minnie-hobby {
+    width: 80%;
+    margin-top: 30px;
+    line-height: 1.8;
+}
+
+.minnie-hobby section {
+    background-color: #fff6f8;
+    padding: 20px;
+    margin: 20px 0;
+    border-radius: 20px;
+    box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.minnie-hobby h2 {
+    color: #e75480;
+    margin-bottom: 10px;
+}
+
+.minnie-hobby p {
+    color: #444;
+    font-size: 16px;
+}
+
+
+/* 響應式設計 - 平板 */
+@media (max-width: 1024px) {
+    .minnie-hobby {
+        width: 90%;
+        margin: 20px auto;
+    }
+}
+
+/* 響應式設計 - 手機 */
+@media (max-width: 768px) {
+    .minnie-hobby {
+        width: 95%;
+        margin: 15px auto;
+    }
+    
+    .minnie-hobby section {
+        padding: 15px;
+        margin: 15px 0;
+        border-radius: 15px;
+    }
+    
+    .minnie-hobby h2 {
+        font-size: 1.3em;
+        margin-bottom: 8px;
+    }
+    
+    .minnie-hobby p {
+        font-size: 0.95em;
+        line-height: 1.6;
+    }
+}
+
+/* 響應式設計 - 小型手機 */
+@media (max-width: 480px) {
+    .minnie-hobby {
+        width: 98%;
+        margin: 10px auto;
+        margin-top: 10px;
+        line-height: 1.6;
+    }
+    
+    .minnie-hobby section {
+        background-color: #fff6f8;
+        padding: 12px;
+        margin: 10px 0;
+        border-radius: 12px;
+        box-shadow: 0px 2px 4px rgba(0, 0, 0, 0.08);
+    }
+    
+    .minnie-hobby h2 {
+        color: #e75480;
+        font-size: 1.1em;
+        margin-bottom: 6px;
+    }
+    
+    .minnie-hobby p {
+        color: #444;
+        font-size: 0.9em;
+        line-height: 1.5;
+    }
+}

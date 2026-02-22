@@ -1,0 +1,129 @@
+.minnie-profile {
+  max-width: 900px;
+  max-height: 537px;
+  margin: 0 auto;
+  padding: 2rem;
+  font-family: "Segoe UI", "Noto Sans TC", sans-serif;
+  color: #333;
+  margin-top: 20px;
+  background-color: #f4acb7;
+}
+
+.minnie-profile section {
+  margin-bottom: 1.5rem;
+  border-radius: 20px;
+
+}
+
+.minnie-profile h2 {
+  font-size: 1.8rem;
+  color: #d81b60;
+  margin-bottom: 8px;
+  margin: 5px;
+  border-left: 6px solid #f48fb1;
+  padding-left: 1rem;
+  
+}
+
+.minnie-profile p {
+  line-height: 1.8;
+  padding-left: 2rem;
+}
+
+.minnie-profile ul {
+  list-style: disc;
+  padding-left: 3rem;
+}
+
+.minnie-profile li {
+  margin-bottom: 0.6rem;
+}
+.skills,
+.experience,
+.personality {
+  background-color: #ffe0e5; /* 淡藍色背景 */
+  padding: 1px 30px;
+  border-radius: 20px;
+  margin-bottom: 30px;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.08);
+}
+
+/* 響應式設計 - 平板 */
+@media (max-width: 1024px) {
+  .minnie-profile {
+    max-width: 90%;
+    padding: 1.5rem;
+  }
+  
+  .minnie-profile h2 {
+    font-size: 1.5rem;
+  }
+}
+
+/* 響應式設計 - 手機 */
+@media (max-width: 768px) {
+  .minnie-profile {
+    max-width: 95%;
+    max-height: none;
+    padding: 1.2rem;
+    margin: 15px auto;
+  }
+  
+  .minnie-profile h2 {
+    font-size: 1.3rem;
+    margin: 3px;
+  }
+  
+  .minnie-profile p {
+    padding-left: 1.5rem;
+    font-size: 0.95em;
+  }
+  
+  .minnie-profile ul {
+    padding-left: 2rem;
+  }
+  
+  .skills,
+  .experience,
+  .personality {
+    padding: 1px 20px;
+    margin-bottom: 20px;
+  }
+}
+
+/* 響應式設計 - 小型手機 */
+@media (max-width: 480px) {
+  .minnie-profile {
+    max-width: 98%;
+    padding: 1rem;
+    margin: 10px auto;
+  }
+  
+  .minnie-profile h2 {
+    font-size: 1.1rem;
+    margin: 2px;
+  }
+  
+  .minnie-profile p {
+    padding-left: 1rem;
+    font-size: 0.9em;
+    line-height: 1.6;
+  }
+  
+  .minnie-profile ul {
+    padding-left: 1.5rem;
+  }
+  
+  .minnie-profile li {
+    margin-bottom: 0.5rem;
+    font-size: 0.9em;
+  }
+  
+  .skills,
+  .experience,
+  .personality {
+    padding: 1px 15px;
+    margin-bottom: 15px;
+    border-radius: 15px;
+  }
+}
